@@ -1,0 +1,10 @@
+{
+  "name": "LegalMetrology Guard",
+  "description": "Packaged Commodities Compliance Verification System under the Legal Metrology (Packaged Commodities) Rules, 2011 for the Directorate of Legal Metrology, Department of Consumer Affairs, Government of India.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

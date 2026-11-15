@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gov-navy: #0B2545;
+  --color-gov-blue: #134074;
+  --color-gov-accent: #0066CC;
+  --color-gov-gold: #D4AF37;
+  --color-gov-saffron: #FF9933;
+  --color-gov-green: #138808;
+  --color-gov-ashoka: #000080;
+  --color-gov-slate: #F4F7FB;
+  --color-gov-border: #E2E8F0;
+  --color-gov-surface: #FFFFFF;
+  --color-gov-text: #1E293B;
+  --color-gov-muted: #64748B;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-gov-slate);
+    color: var(--color-gov-text);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
